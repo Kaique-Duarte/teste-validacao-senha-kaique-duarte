@@ -29,7 +29,11 @@ Caracteres especiais permitidos:
 - Jest (testes de unidade)
 
 ---
+## Ferramentas de apoio
 
+- ChatGPT (auxílio na resolução de dúvidas e organização do código)
+
+---
 ## Estrutura do projeto
 
 ```
